@@ -1,7 +1,6 @@
 import projectOne from "../assets/Project1.png";
 import projectTwo from "../assets/project2.png";
 import projectThree from "../assets/project3.png";
-import projectFour from "../assets/Project4.png";
 import cognidriftImg from "../assets/cognidrift.png";
 import classioImg from "../assets/classio.png";
 import marathonImg from "../assets/marathon.png";
@@ -105,39 +104,6 @@ export const projectsData = [
         desc: "Least-privilege JWT authentication for Owner, Cashier, and Kitchen roles, rate limiting, and 45+ automated integration tests.",
       },
     ],
-  },
-  {
-    id: "insightly",
-    img: projectFour,
-    name: "Insightly News — Modern Editorial Publishing Platform",
-    tagline: "Interactive Full-Stack Journalism & Content Management",
-    techStack: [
-      "React.js",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Tailwind CSS",
-      "Firebase",
-      "JWT",
-      "Stripe",
-    ],
-    description:
-      "A full-stack editorial newspaper platform engineered for high-performance article consumption and publisher content management. Features role-based publisher administration, article review workflows, Firebase authentication, JWT-guarded API routes, and a Stripe payment gateway powering premium subscription tiers.",
-    challenges:
-      "Architecting a multi-publisher content submission and editorial approval pipeline; implementing secure payment webhooks with Stripe for tiered memberships; and building performant article searching and tag-filtering over MongoDB collections with pagination.",
-    improvements:
-      "Planned additions include AI-assisted article summarization, personalized reading recommendation feeds, and push notification dispatching for breaking news bulletins.",
-    github_link: "https://github.com/elite1122/Insightly-Client",
-    live_link: "https://insightly-facts.web.app/",
-    category: "Full Stack",
-    featured: false,
-    problem:
-      "Digital publications require structured editorial submission gates, authenticated author workflows, and gated subscription tiers without sacrificing page load performance.",
-    solution:
-      "Constructed a full-stack journalism CMS combining Firebase authentication, JWT-guarded API endpoints, paginated MongoDB article indexing, and Stripe billing webhooks.",
-    result:
-      "Production editorial platform with role-based publisher administration, article review pipelines, and secure subscription tiering.",
-    gallery: [projectFour],
   },
   {
     id: "marathon",
